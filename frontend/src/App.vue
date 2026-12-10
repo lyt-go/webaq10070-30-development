@@ -88,6 +88,13 @@ const navGroups: NavGroup[] = [
       { label: '回滚记录', path: '/rollback' },
     ],
   },
+  {
+    label: '发布管控',
+    children: [
+      { label: '公开发布确认', path: '/release' },
+      { label: '发布批次记录', path: '/release-records' },
+    ],
+  },
 ]
 
 const navItems = navGroups.flatMap(group => group.children)

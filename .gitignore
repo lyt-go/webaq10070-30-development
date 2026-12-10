@@ -92,6 +92,9 @@ desktop.ini
 *.pid
 *.seed
 
+# ===== 本地领域规则验证脚本（不随前端构建发布） =====
+.verify/
+
 # BEGIN LOCAL BUILD EXCLUSIONS
 **/.git/**
 **/.hg/**

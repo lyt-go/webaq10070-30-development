@@ -16,6 +16,7 @@ import * as monitor from './monitor'
 import * as audit from './audit'
 import * as secrets from './secrets'
 import * as deploy from './deploy'
+import * as release from './release'
 
 const DOMAINS = {
   artifact,
@@ -36,6 +37,7 @@ const DOMAINS = {
   audit,
   secrets,
   deploy,
+  release,
 }
 
 export function domainFor(key: string) {
